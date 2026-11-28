@@ -16,7 +16,7 @@ Created by **Jacxtby** — Step-by-step installation, backup, and mod list guide
 
 ## 1. Base Game Preparation
 
-1. **Install** Game version **`1.4.6.1` a tModLoader version`2026.9.3.1`)**.
+1. **Install** Game version **`1.4.6.1` a tModLoader version`2026.9.3.1`**.
 2. **Turn OFF** Automatic Updates:
    - Navigate to `C:\Program Files (x86)\Steam\steamapps\`
    - Right-click `appmanifest_105600.acf` > **Properties** > Check **Read-only** > **Apply** > **OK**.
